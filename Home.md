@@ -4,10 +4,14 @@
 
 ***
 
-## Background
+## KDI is imported as one of the Introduction of Overseas Quality Courses from University of Trento, Italy.
 
-KDI is imported as one of the Introduction of Overseas Quality Courses from University of Trento, Italy.
+* It focuses on the overall methodology of knowledge graph based heterogeneous datasets integration to answer competency queries across the data sources.
 
-* It focus on the overall methodology of knowledge graph based heterogeneous datasets integration to answer competency queries across the data sources.
+* It will disclose a world of data processing, knowledge management and query oriented data integration pipeline, where you find interesting and necessary topics to become a data engineer, a knowledge modeler and a computer researcher...
 
-* It will disclose a world of data processing, knowledge management and query oriented data integration pipeline, where you find interesting and necessary topics to become a data engineer, a knowledge 
+* It offers a platform of teamwork possibly with oversea students, supervised by top international faculties.
+
+***
+### Useful Links
+[Syllabus](https://github.com/michro/KDI/wiki/syllabus) | [Callendar](https://github.com/michro/KDI/wiki/callendar) | [Faculty](https://github.com/michro/KDI/wiki/faculty)
