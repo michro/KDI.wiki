@@ -4,7 +4,7 @@
 
 ***
 
-## KDI-JLU is the local version of the KDI course by [KnowDive](http://knowdive.disi.unitn.it) from University of Trento, Italy, as one of the Introduction of Overseas Quality Courses. 
+## KDI-JLU is the local version of the [KDI](https://unitn-kdi-2020.github.io/unitn-kdi-2020/) course by [KnowDive](http://knowdive.disi.unitn.it) from University of Trento, Italy, as one of the Introduction of Overseas Quality Courses.
 
 * It focuses on the overall methodology of knowledge graph based heterogeneous datasets integration to answer competency queries across the data sources.
 
@@ -17,9 +17,11 @@
 
 KDI-JLU 2020 will run from Week 16 to Week 18 in the first semester of the 2020-2021 school year.
 
-**10 Courses**
+**<=3 students 1 team**
 
-**3 Class hours**
+**11 Courses**
+
+**3 Class hours 1 course**
 
      1 Flipped classroom with videos
 
@@ -36,6 +38,12 @@ Course | Video | Lecture | Content
 0 | Live | s0 | Course introduction and organisation
 
 1 | [v1](https://unitn-kdi-2020.github.io/unitn-kdi-2020/materials/videos/W1.L1.M1.T2.Representation-small.mkv) | [s1](https://unitn-kdi-2020.github.io/unitn-kdi-2020/materials/slides/W1.L1.M1.T2.Representation.pdf) | Introduction & Representation Diversity
+
+2 | | |
+
+3 | | |
+
+[Top](https://github.com/michro/KDI/wiki/)
 ***
 
 # Syllabus
@@ -53,5 +61,32 @@ This course will cover the following topics:
 * an introduction to ontologies, Extended ER models and linguistic resources.
 
 This is a hands-on, lab and experiment based course. Students will be given a data analysis/modelling/integration problem that they will have to solve, possibly, while taking the class. During the experiment, students will have to apply to the problem the notions introduced in class.
+
+[Top](https://github.com/michro/KDI/wiki/)
+
+***
+# Faculty
+
+## Prof. Fausto Giunchiglia
+
+Email: faustoATdisiDOTunitnDOTit
+
+## Dr. Rui ZHANG
+
+Email: ruiATjluDOTeduDOTcn
+
+## Dr. Simone Bocca
+
+Email: simoneDOTboccaATunitnDOTit
+
+## T.A. Yuanwei ZHAO
+
+Email: zhaoyuanwei0410AT163DOTcom
+
+## T.A. Bo WANG
+
+Email: 826704988ATqqDOTcom
+
+### Please substitute AT and DOT with corresponding punctuations in the Email addresses for contacts.
 
 [Top](https://github.com/michro/KDI/wiki/)
