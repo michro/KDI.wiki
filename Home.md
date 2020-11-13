@@ -1,4 +1,4 @@
-# Welcome to the KDI-JLU website!
+# _Welcome to the KDI-JLU website!_
 
 **Here you will find all the related info about KDI (Knowledge and Data Integration) course...**
 
@@ -14,4 +14,4 @@
 
 ***
 ### Useful Links
-[Syllabus](https://github.com/michro/KDI/wiki/syllabus) | [Callendar](https://github.com/michro/KDI/wiki/callendar) | [Faculty](https://github.com/michro/KDI/wiki/faculty)
+[Syllabus](https://github.com/michro/KDI/wiki/Syllabus) | [Callendar](https://github.com/michro/KDI/wiki/Callendar) | [Faculty](https://github.com/michro/KDI/wiki/Faculty)
