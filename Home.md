@@ -1,10 +1,10 @@
 # _Welcome to the KDI-JLU website!_
 
-**Here you will find all the related info about KDI (Knowledge and Data Integration) course...**
+**Here you will find all the related info about KDI (Knowledge and Data Integration) course in Jilin University...**
 
 ***
 
-## KDI is imported as one of the Introduction of Overseas Quality Courses from University of Trento, Italy.
+## KDI-JLU is the local version of the KDI course by [KnowDive](http://knowdive.disi.unitn.it) from University of Trento, Italy, as one of the Introduction of Overseas Quality Courses. 
 
 * It focuses on the overall methodology of knowledge graph based heterogeneous datasets integration to answer competency queries across the data sources.
 
