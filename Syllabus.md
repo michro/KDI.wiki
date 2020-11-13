@@ -15,4 +15,4 @@ This course will cover the following topics:
 
 This is a hands-on, lab and experiment based course. Students will be given a data analysis/modelling/integration problem that they will have to solve, possibly, while taking the class. During the experiment, students will have to apply to the problem the notions introduced in class.
 
-[Home](https://github.com/michro/KDI/wiki/home)
+[Home](https://github.com/michro/KDI/wiki/)
