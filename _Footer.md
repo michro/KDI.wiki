@@ -1,0 +1,1 @@
+[Syllabus](https://github.com/michro/KDI/wiki/Syllabus) | [Callendar](https://github.com/michro/KDI/wiki/Callendar) | [Faculty](https://github.com/michro/KDI/wiki/Faculty)
