@@ -11,7 +11,3 @@
 * It will disclose a world of data processing, knowledge management and query oriented data integration pipeline, where you find interesting and necessary topics to become a data engineer, a knowledge modeler and a computer researcher...
 
 * It offers a platform of teamwork possibly with oversea students, supervised by top international faculties.
-
-***
-### Useful Links
-[Syllabus](https://github.com/michro/KDI/wiki/Syllabus) | [Callendar](https://github.com/michro/KDI/wiki/Callendar) | [Faculty](https://github.com/michro/KDI/wiki/Faculty)
