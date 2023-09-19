@@ -4,7 +4,7 @@
 
 ***
 
-## KDI-JLU is the local version of the [KDI](https://unitn-knowledge-graph-engineering.github.io/KGE2023-website/) course by the [KnowDive] group (http://knowdive.disi.unitn.it) from University of Trento, Italy, as one of the Introduction of Overseas Quality Courses.
+## KDI-JLU is the local version of the [KDI](https://unitn-knowledge-graph-engineering.github.io/KGE2023-website/) course by the [KnowDive](http://knowdive.disi.unitn.it) group from University of Trento, Italy, as one of the Introduction of Overseas Quality Courses.
 
 * It focuses on the overall methodology of knowledge graph based heterogeneous datasets integration to answer competency queries across the data sources.
 
@@ -41,6 +41,7 @@ KDI-JLU 2023 will run on Wedesday afternoon, from Week 4 to Week 11 in the first
 
 | 8 | Nov. 8 | 1330-1710 | Final Evaluation | N/A |
 
+[Top](https://github.com/michro/KDI/wiki/)
 ***
 
 # Syllabus
