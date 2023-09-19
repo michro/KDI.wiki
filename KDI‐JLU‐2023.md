@@ -17,11 +17,7 @@
 
 KDI-JLU 2023 will run on Wedesday afternoon, from Week 4 to Week 11 in the first semester of the 2023-2024 school year.
 
-**<=3 students per team**
-
-**8 Courses**
-
-**3 Class hours per week**
+**At most 3 students per team, 8 Courses * 3 Class hours per week**
 
 | Course | Date | Time | Lecture | Content |
 
