@@ -23,15 +23,23 @@ KDI-JLU 2023 will run on Wedesday afternoon, from Week 4 to Week 11 in the first
 
 **3 Class hours per week**
 
-Course | Date | Time | Lecture | Content
-1 | Sept. 19 | 1330-1710 | Warming up & the Reuse Problem | slides
-2 | Sept. 27 | 1330-1710 | State of the Art & iTelos | slides
-3 | Oct. 4 | 1330-1710 | Purpose Definition | slides
-4 | Oct. 11 | 1330-1710 | Informal Modeling | slides
-5 | Oct. 18 | 1330-1710 | Mid-Term Evaluation | N/A
-6 | Oct. 25 | 1330-1710 | Formal Modeling | slides
-7 | Nov. 1 | 1330-1710 | Data Integraion | slides
-8 | Nov. 8 | 1330-1710 | Final Evaluation | N/A
+| Course | Date | Time | Lecture | Content |
+
+| 1 | Sept. 19 | 1330-1710 | Warming up & the Reuse Problem | slides |
+
+| 2 | Sept. 27 | 1330-1710 | State of the Art & iTelos | slides |
+
+| 3 | Oct. 4 | 1330-1710 | Purpose Definition | slides |
+
+| 4 | Oct. 11 | 1330-1710 | Informal Modeling | slides |
+
+| 5 | Oct. 18 | 1330-1710 | Mid-Term Evaluation | N/A |
+
+| 6 | Oct. 25 | 1330-1710 | Formal Modeling | slides |
+
+| 7 | Nov. 1 | 1330-1710 | Data Integraion | slides |
+
+| 8 | Nov. 8 | 1330-1710 | Final Evaluation | N/A |
 
 ***
 
