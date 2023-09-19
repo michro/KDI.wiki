@@ -4,7 +4,7 @@
 
 ***
 
-## KDI-JLU is the local version of the [KDI](https://unitn-kdi-2020.github.io/unitn-kdi-2020/) course by [KnowDive](http://knowdive.disi.unitn.it) from University of Trento, Italy, as one of the Introduction of Overseas Quality Courses.
+## KDI-JLU is the local version of the [KDI](https://unitn-knowledge-graph-engineering.github.io/KGE2023-website/) course by the [KnowDive] group (http://knowdive.disi.unitn.it) from University of Trento, Italy, as one of the Introduction of Overseas Quality Courses.
 
 * It focuses on the overall methodology of knowledge graph based heterogeneous datasets integration to answer competency queries across the data sources.
 
@@ -15,35 +15,24 @@
 ***
 # Calendar
 
-KDI-JLU 2020 will run from Week 16 to Week 18 in the first semester of the 2020-2021 school year.
+KDI-JLU 2023 will run on Wedesday afternoon, from Week 4 to Week 11 in the first semester of the 2023-2024 school year.
 
-**<=3 students 1 team**
+**<=3 students per team**
 
-**11 Courses**
+**8 Courses**
 
-**3 Class hours 1 course**
+**3 Class hours per week**
 
-     1 Flipped classroom with videos
+Course | Date | Time | Lecture | Content
+1 | Sept. 19 | 1330-1710 | Warming up & the Reuse Problem | slides
+2 | Sept. 27 | 1330-1710 | State of the Art & iTelos | slides
+3 | Oct. 4 | 1330-1710 | Purpose Definition | slides
+4 | Oct. 11 | 1330-1710 | Informal Modeling | slides
+5 | Oct. 18 | 1330-1710 | Mid-Term Evaluation | N/A
+6 | Oct. 25 | 1330-1710 | Formal Modeling | slides
+7 | Nov. 1 | 1330-1710 | Data Integraion | slides
+8 | Nov. 8 | 1330-1710 | Final Evaluation | N/A
 
-     1 Lecture with explanations
-
-     1 Practice with supervisions
-
-     1 Q&A with discussions
-
-
-
-Course | Video | Lecture | Content
-
-0 | Live | s0 | Course introduction and organisation
-
-1 | [v1](https://unitn-kdi-2020.github.io/unitn-kdi-2020/materials/videos/W1.L1.M1.T2.Representation-small.mkv) | [s1](https://unitn-kdi-2020.github.io/unitn-kdi-2020/materials/slides/W1.L1.M1.T2.Representation.pdf) | Introduction & Representation Diversity
-
-2 | | |
-
-3 | | |
-
-[Top](https://github.com/michro/KDI/wiki/)
 ***
 
 # Syllabus
@@ -79,13 +68,7 @@ Email: ruiATjluDOTeduDOTcn
 
 Email: simoneDOTboccaATunitnDOTit
 
-## T.A. Yuanwei ZHAO
 
-Email: zhaoyuanwei0410AT163DOTcom
-
-## T.A. Bo WANG
-
-Email: 826704988ATqqDOTcom
 
 ### Please substitute AT and DOT with corresponding punctuations in the Email addresses for contacts.
 
