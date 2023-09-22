@@ -21,23 +21,23 @@ KDI-JLU 2023 will run on Wedesday afternoon, from Week 4 to Week 11 in the first
 
 | Course | Date | Time | Lecture | Content |
 
-| 1 | Sept. 19 | 1330-1710 | Warming up & the Reuse Problem | slides |
+| 1 | Sept. 19 | 1330-1700 | Warming up & the Reuse Problem | [Slides 0](https://github.com/michro/KDI/blob/main/Slides/0.Course%20Organization.pdf.pdf) , [Slides 1 (Part 1, 2)](https://github.com/michro/KDI/tree/main/Slides/2023___2024___KGE_slides.pdf) |
 
-| 2 | Sept. 27 | 1330-1710 | State of the Art & iTelos | slides |
+| 2 | Sept. 27 | 1330-1700 | State of the Art & iTelos | [Slides 2 (Part 3, 4)](https://github.com/michro/KDI/tree/main/Slides/2023___2024___KGE_slides.pdf)|
 
-| 3 | Oct. 4 | 1330-1710 | Purpose Definition | slides |
+| 3 | Oct. 4 | 1330-1700 | Purpose Definition | Possibly Postponed. Slides |
 
-| 4 | Oct. 11 | 1330-1710 | Informal Modeling | slides |
+| 4 | Oct. 11 | 1330-1700 | Informal Modeling | Slides |
 
-| 5 | Oct. 18 | 1330-1710 | Mid-Term Evaluation | N/A |
+| 5 | Oct. 18 | 1330-1700 | Mid-Term Evaluation | Student Oral Presentation |
 
-| 6 | Oct. 25 | 1330-1710 | Formal Modeling | slides |
+| 6 | Oct. 25 | 1330-1700 | Formal Modeling | Slides |
 
-| 7 | Nov. 1 | 1330-1710 | Data Integraion | slides |
+| 7 | Nov. 1 | 1330-1700 | Data Integraion | Slides |
 
-| 8 | Nov. 8 | 1330-1710 | Final Evaluation | N/A |
+| 8 | Nov. 8 | 1330-1700 | Final Evaluation | Student Oral Presentation |
 
-[Top](https://github.com/michro/KDI/wiki/)
+[Top](https://github.com/michro/KDI/wiki/KDI‐JLU‐2023/)
 ***
 
 # Syllabus
@@ -56,7 +56,7 @@ This course will cover the following topics:
 
 This is a hands-on, lab and experiment based course. Students will be given a data analysis/modelling/integration problem that they will have to solve, possibly, while taking the class. During the experiment, students will have to apply to the problem the notions introduced in class.
 
-[Top](https://github.com/michro/KDI/wiki/)
+[Top](https://github.com/michro/KDI/wiki/KDI‐JLU‐2023/)
 
 ***
 # Faculty
@@ -77,4 +77,4 @@ Email: simoneDOTboccaATunitnDOTit
 
 ### Please substitute AT and DOT with corresponding punctuations in the Email addresses for contacts.
 
-[Top](https://github.com/michro/KDI/wiki/)
+[Top](https://github.com/michro/KDI/wiki/KDI‐JLU‐2023/)
