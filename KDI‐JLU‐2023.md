@@ -27,7 +27,7 @@ KDI-JLU 2023 will run on Wedesday afternoon, from Week 4 to Week 11 in the first
 
 | 3 | Oct. 4 | 1330-1700 | Purpose Definition | Possibly Postponed. Slides |
 
-| 4 | Oct. 11 | 1330-1700 | Informal Modeling | Slides |
+| 4 | Oct. 11 | 1330-1700 | Informal Modeling | [Slides 3 (Part 4)](https://github.com/michro/KDI/tree/main/Slides/2023___2024___KGE_slides.pdf)|
 
 | 5 | Oct. 18 | 1330-1700 | Mid-Term Evaluation | Student Oral Presentation |
 
